@@ -21,13 +21,13 @@ Weapons have their owning unit id, with Weapon appended. If the unit has more th
 
 Abilities have their owning unit id, with the abil name appended. Abilities that are a a very intrinsic part of the unit are instead scoped as part of the governing unit collection. Examples are:
 
-Maelstrom - DarkArchonSCBWMaelstrom
-Stimpack (Marine) - MarineSCBWStimpack
-Stimpack (Firebat) - FirebatSCBWStimpack
-Transport (Dropship) - DropshipSCBW@Transport
-Lurker Aspect (Hydralisk) - LurkerSCBW@Morph
+* Maelstrom - DarkArchonSCBWMaelstrom
+* Stimpack (Marine) - MarineSCBWStimpack
+* Stimpack (Firebat) - FirebatSCBWStimpack
+* Transport (Dropship) - DropshipSCBW@Transport
+* Lurker Aspect (Hydralisk) - LurkerSCBW@Morph
 
 Researches and upgrades will have their general role, and if it affects a single unit, its unit id prefixed. Examples are:
 
-Leg Enhancements (Zealot) - ZealotSCBWSpeedUpgrade
-Research Mind Control (Dark Archon) - DarkArchonSCBWMindControlResearch
+* Leg Enhancements (Zealot) - ZealotSCBWSpeedUpgrade
+* Research Mind Control (Dark Archon) - DarkArchonSCBWMindControlResearch
